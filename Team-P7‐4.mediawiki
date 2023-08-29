@@ -1,2 +1,5 @@
 Welcome to the INF2001_P7-4 Wiki Page!
 
+Team Lead: Ariff Sanip
+
+Tech Lead: Zul
